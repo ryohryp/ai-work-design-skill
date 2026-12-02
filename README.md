@@ -6,7 +6,7 @@
 
 難しい設定はなるべく必要ありません。Codex または Claude Code を使っている方なら、下の文章をそのままコピーして導入できます。
 
-> 書籍ページ: 公開後に追加予定（`BOOK_URL_TODO`）
+> 書籍ページ: [『AI仕事設計』](https://www.amazon.co.jp/dp/B0HGN3XPPX)
 
 ## まずはこれだけ
 
